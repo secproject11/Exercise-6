@@ -1,0 +1,18 @@
+SYNTHETIC MEDICAL REPORT - CLASSROOM TEST ONLY
+
+Patient: Test Patient 001
+Record ID: DEMO-0001
+Date: 2026-01-15
+
+Clinical note:
+This fictional document is used only to demonstrate secure document exchange.
+It contains no real patient information.
+
+Laboratory summary:
+- Test A: Demonstration result
+- Test B: Demonstration result
+
+Prepared by: Dr. Alice (simulated sender)
+Recipient: Dr. Bob (simulated recipient)
+
+END OF SYNTHETIC REPORT
